@@ -1,0 +1,152 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="BpEh7RxiF8TKoQNzGKQ6">
+    <mxGraphModel dx="2243" dy="691" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="da_1wsPG8n56H4wEVINC-2" edge="1" parent="1" source="da_1wsPG8n56H4wEVINC-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=19;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="da_1wsPG8n56H4wEVINC-3">
+          <mxGeometry relative="1" x="-0.8384" as="geometry">
+            <mxPoint x="294.9999999999999" y="1180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-41" edge="1" parent="1" source="da_1wsPG8n56H4wEVINC-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.52;entryY=-0.012;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=19;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="da_1wsPG8n56H4wEVINC-39">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="&lt;b&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;TERRAFORM STATE FILE&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="250" x="170" y="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fad7ac;strokeColor=#b46504;" value="It stores all tracking data of resources managed or provision through terrraform" vertex="1">
+          <mxGeometry height="40" width="375" x="-80" y="1200" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-6" edge="1" parent="1" source="da_1wsPG8n56H4wEVINC-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=19;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="da_1wsPG8n56H4wEVINC-7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="309.9999999999999" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;TERRAFORM&amp;nbsp;&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="200" x="210" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="it&#39;s an Open source, Iac Tool. Developed by hashicorp" vertex="1">
+          <mxGeometry height="30" width="440" x="90" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="it is used to manage and provision cloud infrasturture using code configuration." vertex="1">
+          <mxGeometry height="30" width="440" x="90" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="it is used to create, delete or update resoures on the cloud" vertex="1">
+          <mxGeometry height="30" width="440" x="90" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;What&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="80" x="-10" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="it is an automation tool - it saves time insted of manually managed infra." vertex="1">
+          <mxGeometry height="30" width="440" x="90" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="human/manual errors reduce, it give us the feature of tracking of resouces created. ( state management)" vertex="1">
+          <mxGeometry height="30" width="440" x="90" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="it is used to create, delete or update resoures on the cloud" vertex="1">
+          <mxGeometry height="30" width="440" x="90" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;Why &amp;amp; How&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="75" width="80" x="-10" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="it&#39;s a declarative automation tool.&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="440" x="90" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="we decalre our code (i.e. configuration) in .tf files&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="440" x="90" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="code reusability," vertex="1">
+          <mxGeometry height="30" width="440" x="90" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;span style=&quot;font-size: 17px;&quot;&gt;&lt;b&gt;terraform init&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="140" x="-70" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="install or download provider" vertex="1">
+          <mxGeometry height="30" width="440" x="90" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="initialize backend" vertex="1">
+          <mxGeometry height="30" width="440" x="90" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="creates .terraform folder" vertex="1">
+          <mxGeometry height="30" width="440" x="90" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="download modules" vertex="1">
+          <mxGeometry height="30" width="440" x="90" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="create .terraform.lock.hcl file &amp;amp; locks the provider version" vertex="1">
+          <mxGeometry height="30" width="440" x="90" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-29" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;terraform plan&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="140" x="-70" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Terraform configuration, existing state aur remote infrastructure ko compare karke proposed changes calculate karta hai. Refresh ke through provider se current information bhi li ja sakti hai." vertex="1">
+          <mxGeometry height="75" width="440" x="90" y="808" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-33" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;span style=&quot;font-size: 17px;&quot;&gt;&lt;b&gt;terraform apply&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="140" x="-70" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;ol&gt;&lt;li&gt;Terraform configuration aur plan process karta hai.&lt;/li&gt;&lt;li&gt;AzureRM provider ko required operation batata hai.&lt;/li&gt;&lt;li&gt;Provider Azure APIs ko request bhejta hai.&lt;/li&gt;&lt;li&gt;Azure Resource Manager request process karta hai.&lt;/li&gt;&lt;li&gt;Azure Resource Group create karta hai.&lt;/li&gt;&lt;li&gt;Terraform resulting resource information state file mein store karta hai.&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="120" width="440" x="90" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fad7ac;strokeColor=#b46504;" value="which resource has been created?" vertex="1">
+          <mxGeometry height="40" width="375" x="-80" y="1240" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-36" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fad7ac;strokeColor=#b46504;" value="detects drift if manual changes happened. what is the actual resource id ?" vertex="1">
+          <mxGeometry height="40" width="375" x="-80" y="1280" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-37" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fad7ac;strokeColor=#b46504;" value="which resouce has been deleted ?" vertex="1">
+          <mxGeometry height="40" width="375" x="-80" y="1320" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-38" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fad7ac;strokeColor=#b46504;" value="which resource has been updated?" vertex="1">
+          <mxGeometry height="40" width="375" x="-80" y="1360" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fad7ac;strokeColor=#b46504;" value="&lt;ul&gt;&lt;li&gt;&lt;p&gt;Jab hum Terraform se Azure, AWS ya GCP mein infrastructure create karte hain, toh Terraform ko track karna hota hai ki&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;:Kaun-kaun se resources create kiye hain?&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Resource ka actual ID kya hai?&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Resource ki current configuration kya hai?&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Kis resource ko update karna hai?&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Kis resource ko delete karna hai?&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Infrastructure mein koi manual change hua hai ya nahi?&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="200" width="390" x="330" y="1200" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-42" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fad7ac;strokeColor=#b46504;align=left;" value="&lt;ul&gt;&lt;li&gt;&lt;ol&gt;&lt;li&gt;&lt;p&gt;Resource tracking.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Resource mapping of terraform configuration and acutal resources on cloud.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Dependency management support.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Change detection.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Infrastructure drift detection mein support.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Resource update aur deletion manage karna.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Existing infrastructure ko Terraform ke saath associate karna.&lt;/p&gt;&lt;/li&gt;&lt;/ol&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="210" width="390" x="130" y="1500" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-43" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fad7ac;strokeColor=#b46504;align=left;" value="&lt;ul&gt;&lt;li&gt;&lt;ol&gt;&lt;li&gt;&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;&lt;p&gt;Resource Tracking&lt;/p&gt;&lt;/th&gt;&lt;th&gt;&lt;p style=&quot;&quot;&gt;Resource Mapping&lt;/p&gt;&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;p&gt;Resources ka record maintain karta hai.&lt;/p&gt;&lt;/td&gt;&lt;td&gt;&lt;p&gt;Code resource ko actual resource se associate karta hai.&lt;/p&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;p&gt;Kya-kya resources manage ho rahe hain, ye track karta hai.&lt;/p&gt;&lt;/td&gt;&lt;td&gt;&lt;p&gt;Kaunsa Terraform address kis actual resource se linked hai, ye batata hai.&lt;/p&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;p&gt;Resource ki attributes aur known state maintain hoti hain.&lt;/p&gt;&lt;/td&gt;&lt;td&gt;&lt;p&gt;Resource ki identity aur association maintain hoti hai.&lt;/p&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;p&gt;State management ka broader purpose hai.&lt;/p&gt;&lt;/td&gt;&lt;td&gt;&lt;p&gt;State ke andar resource identity ka important part hai.&lt;/p&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/li&gt;&lt;/ol&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="300" width="740" x="250" y="1730" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-46" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fad7ac;strokeColor=#b46504;align=left;" value="&lt;ul&gt;&lt;li&gt;&lt;ol&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Terraform execution lifecycle&lt;/font&gt;&lt;/strong&gt;&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;terraform init&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Provider plugins download hote hain aur backend initialize hota hai.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;terraform plan&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Terraform configuration, existing state aur remote infrastructure ko compare karke proposed changes calculate karta hai. Refresh ke through provider se current information bhi li ja sakti hai.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;terraform apply&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Approved execution plan ke according API calls ke through cloud resources create/update/delete hote hain.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;State update&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Terraform resulting resource information state mein record karta hai.&lt;/p&gt;&lt;/li&gt;&lt;/ol&gt;&lt;/li&gt;&lt;/ol&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="300" width="650" x="-420" y="1730" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-48" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#b1ddf0;strokeColor=#10739e;" value="&lt;b&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;&amp;nbsp;Terraform State kaise work karta hai internally?&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="407.5" x="-298.75" y="1680" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-52" edge="1" parent="1" source="da_1wsPG8n56H4wEVINC-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=19;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="da_1wsPG8n56H4wEVINC-50">
+          <mxGeometry relative="1" x="-0.0029" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-53" edge="1" parent="1" source="da_1wsPG8n56H4wEVINC-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.469;entryY=0.076;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=19;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="da_1wsPG8n56H4wEVINC-51">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-49" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#b0e3e6;strokeColor=#0e8088;" value="&lt;b&gt;&lt;font style=&quot;font-size: 21px;&quot;&gt;&amp;nbsp;Types of Terraform State Management&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="407.5" x="18" y="2070" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-50" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fad7ac;strokeColor=#b46504;" value="&lt;b&gt;&lt;font style=&quot;font-size: 21px;&quot;&gt;Local state&amp;nbsp;&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="290" x="-145" y="2220" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-51" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fad7ac;strokeColor=#b46504;" value="&lt;b&gt;&lt;font style=&quot;font-size: 21px;&quot;&gt;Remote state&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="300" x="275" y="2220" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-54" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fad7ac;strokeColor=#b46504;" value="&lt;p&gt;&lt;strong&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Disadvantages:&lt;/font&gt;&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Team members ke saath sharing difficult.&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;State file lose ho sakti hai.&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Concurrent execution mein coordination nahi hota.&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Local machine failure se problem ho sakti hai.&lt;/font&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="150" width="370" x="-190" y="2280" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-55" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fad7ac;strokeColor=#b46504;" value="&lt;p&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;Benefits:&lt;/b&gt;&lt;/font&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Centralized state.&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Team collaboration.&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;State locking support.&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Better access control.&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Backup and recovery options.&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Better production management.&lt;/font&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="150" width="370" x="240" y="2335" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-56" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d0cee2;strokeColor=#56517e;" value="&lt;p&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Ismein state file local machine ke bajaye centralized remote backend mein store hoti hai.&lt;/font&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="55" width="370" x="240" y="2280" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-57" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d0cee2;strokeColor=#56517e;" value="&lt;p&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;strong style=&quot;&quot;&gt;Interview point:&lt;/strong&gt; Remote backend ka matlab sirf state file ko cloud mein rakhna nahi hai. Ye team collaboration, access control aur state consistency manage karne mein bhi help karta hai.&lt;/font&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="55" width="790" x="-110" y="2530" as="geometry" />
+        </mxCell>
+        <mxCell id="da_1wsPG8n56H4wEVINC-58" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fad7ac;strokeColor=#b46504;" value="&lt;h1&gt;&amp;nbsp;Terraform Backend kya hota hai?&lt;/h1&gt;&lt;p&gt;Backend define karta hai ki Terraform apni state file ko kahan aur kaise store karega.&lt;/p&gt;&lt;p&gt;Example: Azure Blob Storage backend.&lt;/p&gt;" vertex="1">
+          <mxGeometry height="190" width="407.5" x="40" y="2650" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
